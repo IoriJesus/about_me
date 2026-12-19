@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Principal Software Architect | Enterprise Architecture, Security & Technical Leadership">
+    <title>Iori Montes — Software Architect</title>
+    <link rel="icon" type="image/x-icon" href="static/images/favicon.ico">
+    <script>
+        (function () {
+            try {
+                var stored = localStorage.getItem('theme');
+                var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+                var theme = stored || (prefersDark ? 'dark' : 'light');
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Premium Navigation -->
+    <header class="navbar">
+        <div class="nav-wrapper">
+            <div class="logo-container">
+                <span class="brand-initials">IM</span>
+                <span class="brand-title">Software Architect</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#vision" class="nav-link" title="Start here">Start here</a>
+                <a href="#expertise" class="nav-link" title="Deep technical expertise">What i do</a>
+                <a href="#work" class="nav-link" title="See what I've built">My projects</a>
+                <a href="#experience" class="nav-link" title="My professional story">Professional journey</a>
+                <a href="#contact" class="nav-link" title="Let's connect">Let’s talk</a>
+            </nav>
+            <button class="theme-toggle" aria-label="Toggle theme" title="Toggle theme">
+                <span class="icon-sun" aria-hidden="true"></span>
+                <span class="icon-moon" aria-hidden="true"></span>
+            </button>
+
+            <button class="nav-toggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Spectacular Hero Section -->
+        <section id="vision" class="hero">
+            <div class="hero-background">
+                <div class="gradient-orb orb-1"></div>
+                <div class="gradient-orb orb-2"></div>
+                <div class="gradient-orb orb-3"></div>
+                <canvas id="particle-canvas"></canvas>
+            </div>
+            <div class="hero-grid">
+                <div class="hero-main">
+                    <h1 class="hero-title">
+                        <span class="title-word">Software</span>
+                        <span class="title-word">Architect</span>
+                    </h1>
+                    <p class="hero-tagline">Architect systems that scale with business. Embed security into every layer.
+                        Guide teams through uncertainty and complexity.</p>
+                    <div class="hero-quote-box">
+                        <p class="hero-quote">"It is not the nature of your talent, it is the strength of your
+                            convictions."</p>
+                        <footer class="quote-author">— Iori Montes</footer>
+                    </div>
+                    <div class="hero-actions">
+                        <a href="#work" class="btn btn-primary" aria-label="View portfolio and real-world projects">See
+                            What I Build</a>
+                        <a href="https://mx.linkedin.com/in/iorimontes" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-outline btn-linkedin"
+                            aria-label="Connect on LinkedIn - fastest way to reach me">Connect on LinkedIn</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="floating-element el-1"><span class="value-signal">Scale to<br>Millions</span></div>
+                    <div class="floating-element el-2"><span class="value-signal">Security by<br>Design</span></div>
+                    <div class="floating-element el-3"><span class="value-signal">Led Teams<br>of 30+</span></div>
+                </div>
+            </div>
+            <button class="scroll-prompt" aria-label="Scroll to next section">
+                <span>Scroll to explore</span>
+                <div class="scroll-animation"></div>
+            </button>
+        </section>
+
+        <!-- Expertise Section -->
+        <section id="expertise" class="expertise">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>How i deliver value</h2>
+                    <p>Strategic capabilities that reduce risk, accelerate growth, and scale with your business</p>
+                </div>
+                <div class="expertise-grid">
+                    <div class="expertise-card expertise-featured">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M21 7.5l-9-5.25L3 7.5m18 0l-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                            </svg>
+                        </div>
+                        <h3>Systems that scale under pressure</h3>
+                        <p>Architect infrastructure that handles millions of users without breaking. Design for growth
+                            before you need it.</p>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+                            </svg>
+                        </div>
+                        <h3>Security built in, not bolted on</h3>
+                        <p>Embed compliance and threat mitigation from day one. Protect your business reputation and
+                            customer trust.</p>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z" />
+                            </svg>
+                        </div>
+                        <h3>Data-driven decision making</h3>
+                        <p>Transform raw data into strategic advantage. Build platforms that empower teams to act on
+                            insight, not intuition.</p>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z" />
+                            </svg>
+                        </div>
+                        <h3>Leadership through complexity</h3>
+                        <p>Guide teams through ambiguity and technical debt. Establish processes that outlive projects.
+                        </p>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
+                            </svg>
+                        </div>
+                        <h3>Velocity without compromising quality</h3>
+                        <p>Automate away risk. Ship faster with CI/CD pipelines, infrastructure-as-code, and integrated
+                            security.</p>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.42-3.113 1.157-4.418" />
+                            </svg>
+                        </div>
+                        <h3>Global reliability at scale</h3>
+                        <p>Multi-region architectures with 99.99% uptime. Your customers never see downtime, even during
+                            incidents.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work/Projects Showcase -->
+        <section id="work" class="work-showcase">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>Featured Work</h2>
+                    <p>Case studies representing enterprise-scale architectural solutions</p>
+                </div>
+                <div class="projects-showcase">
+
+                    <!-- Project 1 -->
+                    <article class="project-showcase">
+                        <div class="project-visual">
+                            <img src="static/images/projects/sales_analysis.opt.webp" alt="Sales Analytics"
+                                class="project-image">
+                            <div class="project-overlay"></div>
+                            <div class="project-badge">Data Platform</div>
+                        </div>
+                        <div class="project-details">
+                            <h3>Enterprise Sales Analytics Platform</h3>
+                            <p>Architected real-time analytics platform aggregating data from 12+ sources, enabling
+                                executive dashboards with 60% faster insights. Designed ETL pipelines, dimensional
+                                models, and predictive analytics for revenue forecasting.</p>
+                            <div class="project-tags">
+                                <span>Data Warehousing</span>
+                                <span>Analytics</span>
+                                <span>Python/SQL</span>
+                                <span>Leadership</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-showcase project-reversed">
+                        <div class="project-visual">
+                            <img src="static/images/projects/report_server.opt.webp" alt="Oracle Reports"
+                                class="project-image">
+                            <div class="project-overlay"></div>
+                            <div class="project-badge">Database Systems</div>
+                        </div>
+                        <div class="project-details">
+                            <h3>Oracle Enterprise Reporting System</h3>
+                            <p>Designed and optimized high-performance Oracle-based reporting infrastructure for 10M+
+                                daily records. Implemented complex PL/SQL procedures, achieved 85% query performance
+                                improvement, and established role-based security controls.</p>
+                            <div class="project-tags">
+                                <span>Oracle DB</span>
+                                <span>PL/SQL</span>
+                                <span>Performance</span>
+                                <span>Security</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-showcase">
+                        <div class="project-visual">
+                            <img src="static/images/projects/video_game.opt.webp" alt="Game Engine"
+                                class="project-image">
+                            <div class="project-overlay"></div>
+                            <div class="project-badge">Software Engineering</div>
+                        </div>
+                        <div class="project-details">
+                            <h3>Real-Time Game Engine Architecture</h3>
+                            <p>Architected event-driven game engine handling 500+ concurrent entities with 60 FPS
+                                performance. Designed collision detection algorithms, AI behavior systems, and resource
+                                optimization techniques. University capstone project demonstrating advanced systems
+                                design.</p>
+                            <div class="project-tags">
+                                <span>Java</span>
+                                <span>Architecture</span>
+                                <span>Algorithms</span>
+                                <span>Performance</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 4 -->
+                    <article class="project-showcase project-reversed">
+                        <div class="project-visual">
+                            <img src="static/images/projects/odoo.opt.webp" alt="Odoo ERP Modules"
+                                class="project-image">
+                            <div class="project-overlay"></div>
+                            <div class="project-badge">ERP Systems</div>
+                        </div>
+                        <div class="project-details">
+                            <h3>Custom Odoo ERP Modules</h3>
+                            <p>Architected enterprise-grade Odoo modules automating complex business workflows for
+                                manufacturing and distribution. Designed custom business logic, workflow automation, and
+                                integration layers with CRM and BI systems. Enabled real-time inventory management with
+                                40% efficiency gains.</p>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>Odoo</span>
+                                <span>ERP</span>
+                                <span>Integration</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 5 -->
+                    <article class="project-showcase">
+                        <div class="project-visual">
+                            <img src="static/images/projects/weka.opt.webp" alt="Weka ML Classification"
+                                class="project-image">
+                            <div class="project-overlay"></div>
+                            <div class="project-badge">Machine Learning</div>
+                        </div>
+                        <div class="project-details">
+                            <h3>Machine Learning Classification Systems</h3>
+                            <p>Developed ML solutions for business classification and customer segmentation using Weka.
+                                Designed feature engineering pipelines, evaluated multiple algorithms, and optimized
+                                model performance to 92% accuracy. Applied statistical analysis and cross-validation
+                                ensuring reliability.</p>
+                            <div class="project-tags">
+                                <span>Weka</span>
+                                <span>ML</span>
+                                <span>Classification</span>
+                                <span>Analytics</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 6 -->
+                    <article class="project-showcase project-reversed">
+                        <div class="project-visual">
+                            <img src="static/images/projects/web_site.opt.webp" alt="Enterprise Web Applications"
+                                class="project-image">
+                            <div class="project-overlay"></div>
+                            <div class="project-badge">Full-Stack</div>
+                        </div>
+                        <div class="project-details">
+                            <h3>Enterprise Web Applications</h3>
+                            <p>Architected full-stack web solutions for enterprise clients. Designed RESTful APIs,
+                                implemented authentication/authorization frameworks, and built responsive interfaces.
+                                Established CI/CD pipelines and monitoring infrastructure achieving 99.8% uptime.</p>
+                            <div class="project-tags">
+                                <span>Python/Django</span>
+                                <span>JavaScript</span>
+                                <span>REST APIs</span>
+                                <span>DevOps</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>Professional Journey</h2>
+                    <div class="profile-header">
+                        <h3 class="full-name">Jesús Iori Montes Martínez <span class="suffix">(SSA &amp; SS)</span></h3>
+                        <div class="contact-line">consultor.software1@gmail.com &nbsp; | &nbsp; consultor.solutions
+                            &nbsp;</div>
+                        <p class="professional-summary">
+                            Senior leader specializing in high-performance enterprise solutions, with deep expertise in
+                            Python and Oracle Database, complemented by strong DevSecOps practices to deliver secure,
+                            scalable, and reliable platforms. Proven track record in designing advanced ETL and data
+                            transformation pipelines, developing Disaster Recovery Plans (DRP), and designing end-to-end
+                            business processes using BPMN. Experienced in building executive-level KPI dashboards and
+                            performance reports that support data-driven decision-making. Recognized for enforcing
+                            rigorous software quality and cybersecurity standards, mentoring high-performing engineering
+                            teams, and translating complex technical strategies into measurable business outcomes.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item"></div>
+                    <div class="timeline-item"></div>
+                    <div class="timeline-item"></div>
+                    <div class="timeline-item"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>Architecture built for what comes next</h2>
+                    <p>Designing and leading technology where execution, resilience, and business outcomes actually
+                        matter.</p>
+                </div>
+                <div style="max-width: 720px; margin: auto; padding: var(--spacing-xl) 0;">
+                    <div class="contact-panel" role="region" aria-labelledby="contact-heading">
+                        <h3 id="contact-heading" style="margin:0 0 var(--spacing-sm) 0;">Architecture for decisions that
+                            can’t fail</h3>
+                        <p id="contact-subhead" style="margin:0 0 var(--spacing-md); color:var(--muted);">I work with
+                            founders, executives, and hiring leaders who need more than implementation — they need
+                            clarity, strategic thinking, and systems that scale with the business.</p>
+
+                        <div class="contact-actions" style="display:flex;flex-direction:column;gap:var(--spacing-md);">
+                            <a href="https://mx.linkedin.com/in/iorimontes" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-primary contact-linkedin" role="button"
+                                aria-labelledby="linkedin-title linkedin-desc" aria-describedby="contact-subhead">
+                                <span style="display:inline-flex;align-items:center;gap:10px;">
+                                    <span class="icon-linkedin" aria-hidden="true"
+                                        style="display:inline-block;vertical-align:middle;">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg" focusable="false" aria-hidden="true">
+                                            <path
+                                                d="M4.98 3.5C4.98 4.60457 4.08557 5.5 2.98 5.5C1.87443 5.5 0.98 4.60457 0.98 3.5C0.98 2.39543 1.87443 1.5 2.98 1.5C4.08557 1.5 4.98 2.39543 4.98 3.5Z"
+                                                fill="currentColor" />
+                                            <path d="M0.75 8.25H5.25V23.25H0.75V8.25Z" fill="currentColor" />
+                                            <path
+                                                d="M8.25 8.25H12.5V10.25H12.56C13.24 9.18 14.84 8 17.23 8C21.13 8 22 10.86 22 14.61V23.25H17.5V15.63C17.5 13.86 17.46 11.6 15.02 11.6C12.56 11.6 12.25 13.41 12.25 15.51V23.25H7.75V8.25H8.25Z"
+                                                fill="currentColor" />
+                                        </svg>
+                                    </span>
+                                    <span style="display:flex;flex-direction:column;text-align:left;">
+                                        <span id="linkedin-title" style="font-weight:600;">Connect on LinkedIn</span>
+                                        <small id="linkedin-desc" style="color:var(--muted);">Best for executive
+                                            conversations, senior roles, and strategic collaborations.</small>
+                                    </span>
+                                </span>
+                            </a>
+
+                            <a href="mailto:consultor.software1@gmail.com" class="btn btn-outline contact-email"
+                                role="button" aria-label="Send an email to consultor.software1@gmail.com"
+                                style="display:flex;justify-content:space-between;align-items:center;">
+                                <span style="display:flex;flex-direction:column;text-align:left;">
+                                    <span style="font-weight:600;">Send me an email</span>
+                                    <small style="color:var(--muted);">For detailed role discussions, consulting
+                                        proposals, or partnership inquiries.</small>
+                                </span>
+                                <span aria-hidden="true" style="opacity:0.9;">✉️</span>
+                            </a>
+
+                            <!-- Certifications intentionally moved to footer -->
+
+                            <p class="contact-note" style="margin-top:var(--spacing-sm); color:var(--muted);">I focus on
+                                high-impact roles, consulting, and long-term partnerships where technology drives
+                                business outcomes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-main">
+                <div class="footer-name">Jesús Iori Montes Martínez</div>
+                <div class="footer-title">Software Architect — Enterprise Architecture &amp; Technical
+                    Leadership</div>
+            </div>
+
+            <nav class="footer-contacts" aria-label="Contact and profiles">
+                <a class="footer-link" href="https://mx.linkedin.com/in/iorimontes" target="_blank"
+                    rel="noopener noreferrer" aria-label="Open LinkedIn profile (opens in new tab)">
+                    <span class="footer-icon" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+                        </svg>
+                    </span>
+                    <span class="footer-link-text">LinkedIn</span>
+                </a>
+
+                <a class="footer-link" href="mailto:consultor.software1@gmail.com"
+                    aria-label="Send email to consultor.software1@gmail.com">
+                    <span class="footer-icon" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25H4.5a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5H4.5A2.25 2.25 0 002.25 6.75m19.5 0h-15m12.75 5.25v6m0 0v1.5a2.25 2.25 0 01-2.25 2.25H5.25a2.25 2.25 0 01-2.25-2.25v-1.5m15-6v-3.75h.008v3.75m0 0H21m-1.5-6h-15v3.75a2.25 2.25 0 002.25 2.25h10.5a2.25 2.25 0 002.25-2.25V4.5z" />
+                        </svg>
+                    </span>
+                    <span class="footer-link-text">Email</span>
+                </a>
+
+                <a class="footer-link" href="https://consultor.solutions" target="_blank" rel="noopener noreferrer"
+                    aria-label="Visit consultor.solutions (opens in new tab)">
+                    <span class="footer-icon" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.42-3.113 1.157-4.418" />
+                        </svg>
+                    </span>
+                    <span class="footer-link-text">Website</span>
+                </a>
+
+                <a class="footer-link footer-link-secondary"
+                    href="https://mega.nz/folder/h2hwxDhL#XHMsq7flYQK6sYPx49MYLw" target="_blank"
+                    rel="noopener noreferrer" aria-label="View certifications and credentials (opens in new tab)">
+                    <span class="footer-icon" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </span>
+                    <span class="footer-link-text">Certifications</span>
+                </a>
+            </nav>
+
+            <p class="footer-note">&copy; 2026. Enterprise architecture, technical leadership, innovation.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
